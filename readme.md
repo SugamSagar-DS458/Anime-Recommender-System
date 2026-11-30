@@ -84,6 +84,7 @@ The application will open automatically in your browser at `http://localhost:850
 3. Click **New app**, select your repository and branch (`main`), and set **Main file path** to `content_recommender_system.py`.
 4. Click **Deploy!**
 
+[My Live App](https://anime-recommender-system-sugamsagar-ds458.streamlit.app/)
 ---
 
 ## 🛠️ Tech Stack
